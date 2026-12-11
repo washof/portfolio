@@ -1,4 +1,9 @@
 # Rapport final
+>Note : ce notebook est moche parceque je l'ai écrit sur LaTeX dans le but de l'exporter comme *.pdf (il est disponible dans le dossier zippé sur OneDrive). Vu qu'il faut ajouter le rapport en *.md, je l'ai simplement exporté sous se format sans prendre plus de temps de modifier la mise en page! 
+
+>Pour les prochaines années je trouve que ça serait cool d'avoir une marche à suivre claire dès le départ (ça fait une semaine que j'ai finit le travail mais à chaque fois il y a une nouvelle info qui me force à changer des trucs dans tous les sens!) 
+
+>Bonne lecture!
 ## Introduction
 
 Les quartiers riches sont souvent associés à des parcs et des espaces
