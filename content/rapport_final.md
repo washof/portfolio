@@ -103,11 +103,18 @@ manquantes, qui ne sont pas gérées par le modèle OLS de sklearn.
 Les prédictions du modèle suivent de proche la distribution de la
 canopée dans la ville de Genève. On peut bien comparer ceci sur la
 Figure [1](#fig:comparaison){reference-type="ref"
-reference="fig:comparaison"}.
+reference="fig:comparaison"}. Une carte des prédictions au format A4 est
+diponible dans les annexes (également disponible dans le fichier \*.ZIP
+à [télécharger depuis
+OneDrive](https://unils-my.sharepoint.com/:f:/g/personal/wassily_hofer_unil_ch/IgAcFK4mWfjSQq4DaMDdSBubASo9zu5Cc0NWESyflItZU_U?e=HjyZey)
+au format \*.pdf)
 
-![[]{#fig:comparaison label="fig:comparaison"}Carte de prédiction de la
-canopée et répartition
-réelle.](./img/carte_comparaisons.png){#fig:comparaison width="\\textwidth"}
+<figure id="fig:comparaison" data-latex-placement="H">
+<img src="./img/carte_comparaisons.png" />
+<figcaption><span id="fig:comparaison"
+data-label="fig:comparaison"></span>Carte de prédiction de la canopée et
+répartition réelle.</figcaption>
+</figure>
 
 Ces résultats, bien que satisfaisants, sont a prendre avec des pincettes
 : la distribution des résidus
@@ -124,9 +131,6 @@ modèle.
 Il est toutefois intéressant de noter que le résidu moyen est de
 seulement ±2.9%.
 
-![[]{#fig:residus label="fig:residus"}Distribution des
-résidus.](./img/residus.png){#fig:residus width="60%"}
-
 Il en est de même pour l'intervalle de prédiction des résultats. En
 effet, il est proche de 25% (-14.05 à +11.61% autour de chaque
 prédiction). Ceci pourait toutefois être du à la méthodologie utilisée
@@ -137,6 +141,12 @@ alternative à disposition (scikit-learn de fournit pas de méthode
 intégrée pour calculer ces scores, à l'inverse de `statsmodels`). J'ai
 calculé cet intervalle dans le but de déterminer la précision des
 prédictions individuelles obtenues.
+
+<figure id="fig:residus" data-latex-placement="H">
+<img src="./img/residus.png" style="width:60.0%" />
+<figcaption><span id="fig:residus"
+data-label="fig:residus"></span>Distribution des résidus.</figcaption>
+</figure>
 
 # Conclusion
 
@@ -195,13 +205,21 @@ sources principales sont:
 - swisstopo
 
 Le notebook dans lequel tout ce travail a été fait est disponible à
-l'adresse suivante :\
-<https://washof.github.io/portfolio/content/mon-projet/>.
+[l'adresse GitHub
+suivante](https://washof.github.io/portfolio/content/mon-projet/).
 
 L'ensemble des données utiles à cette analyse est disponible sur
 [OneDrive](https://unils-my.sharepoint.com/:f:/g/personal/wassily_hofer_unil_ch/IgAcFK4mWfjSQq4DaMDdSBubASo9zu5Cc0NWESyflItZU_U?e=HjyZey).
 
 # Annexes
 
-![[]{#fig:schema label="fig:schema"}Schéma de
-prétraitement.](./img/schema_final.png){#fig:schema width="55%"}
+<figure id="fig:schema" data-latex-placement="H">
+<img src="./img/schema_final.png" style="width:55.0%" />
+<figcaption><span id="fig:schema" data-label="fig:schema"></span>Schéma
+de prétraitement.</figcaption>
+</figure>
+<figure id="fig:schema" data-latex-placement="H">
+<img src="./img/carte_prediction_whofer.png" style="width:100.0%" />
+<figcaption><span id="fig:schema" data-label="fig:schema"></span>Schéma
+de prétraitement.</figcaption>
+</figure>
