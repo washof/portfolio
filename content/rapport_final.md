@@ -1,4 +1,5 @@
-# Introduction
+# Rapport final
+## Introduction
 
 Les quartiers riches sont souvent associés à des parcs et des espaces
 verts tandis que les quartiers plus populaires sont souvent vu comme
@@ -25,9 +26,9 @@ OneDrive](https://unils-my.sharepoint.com/:f:/g/personal/wassily_hofer_unil_ch/I
 et sur mon [site
 GitHub](https://washof.github.io/portfolio/content/mon-projet/).
 
-# Méthode d'analyse
+## Méthode d'analyse
 
-## Géodonnées
+### Géodonnées
 
 Les données utilisées dans ce travail proviennent d'une part du [Système
 d'information du territoire à Genève](https://sitg.ge.ch/) pour les
@@ -38,7 +39,7 @@ suivent le découpage des sous-secteurs statistiques du canton et sont
 sous forme vectorielle (Polygones). La source est disponibles en fin de
 ce document.
 
-## Traitement des données brutes
+### Traitement des données brutes
 
 Dans un premier temps, j'ai modifié manuellement les données issues des
 différents fournisseurs, pour avoir un champ unique pour comparer les
@@ -50,7 +51,7 @@ J'ai également regroupé les jeux de données (tabulaires et géospatiaux)
 dans un même fichier geopackage pour plus de facilité dans le
 traitement.
 
-## Chaîne de géotraitement
+### Chaîne de géotraitement
 
 Dans un second temps, j'ai fait les calculs nécessaires à ma
 modélisation puis j'ai agrégé toutes les informations qui me seraient
@@ -73,7 +74,7 @@ maitre](https://washof.github.io/portfolio/content/mon-projet/).
 
 - merge de toutes les couches construites ci-dessus (6 couches)
 
-## Modèle de régression
+### Modèle de régression
 
 J'ai entrainé deux modèles de régression différents sur un jeu
 d'entrainement et j'ai ensuite comparés leur scores sur un jeu de test
@@ -98,7 +99,7 @@ sur l'ensemble des données (jeu d'entrainement, de test et les quelques
 secteurs mis de côté auparavent car ils contenaient des valeurs
 manquantes, qui ne sont pas gérées par le modèle OLS de sklearn.
 
-# Résultats
+## Résultats
 
 Les prédictions du modèle suivent de proche la distribution de la
 canopée dans la ville de Genève. On peut bien comparer ceci sur la
@@ -148,7 +149,7 @@ prédictions individuelles obtenues.
 data-label="fig:residus"></span>Distribution des résidus.</figcaption>
 </figure>
 
-# Conclusion
+## Conclusion
 
 La visualisation des résultats permet de voir qu'il existe une disparité
 quant à la couverture de canopée dans la ville de Genève. Le taux de
@@ -186,7 +187,7 @@ des résultats, avec des test supplémentaires (intervalles de confiance
 sur le R² par exemple). Il existe très certainement une manière de
 rendre ces résultats plus significatifs sans changer trop le modèle.
 
-# Références
+## Références
 
 La liste complète des références pour les données est disponible dans la
 première partie du [notebook
@@ -211,7 +212,7 @@ suivante](https://washof.github.io/portfolio/content/mon-projet/).
 L'ensemble des données utiles à cette analyse est disponible sur
 [OneDrive](https://unils-my.sharepoint.com/:f:/g/personal/wassily_hofer_unil_ch/IgAcFK4mWfjSQq4DaMDdSBubASo9zu5Cc0NWESyflItZU_U?e=HjyZey).
 
-# Annexes
+## Annexes
 
 <figure id="fig:schema" data-latex-placement="H">
 <img src="./img/schema_final.png" style="width:55.0%" />
